@@ -5,3 +5,6 @@ __pycache__/
 .DS_Store
 .venv/
 .claude/
+blog.md
+blog_notes.md
+xiaohongshu.md
