@@ -5,7 +5,7 @@ import requests
 from datetime import datetime
 from pathlib import Path
 
-DATA_DIR = Path("data")
+DATA_DIR = Path(__file__).parent / "data"
 DATA_DIR.mkdir(exist_ok=True)
 
 # 城市名 → IATA 机场代码
